@@ -1,21 +1,21 @@
 {
-  "iteration": 467619,
-  "stepIteration": 78444,
+  "iteration": 467676,
+  "stepIteration": 78501,
   "featureSeedVersion": 3,
-  "pairs": 48096736,
+  "pairs": 48104032,
   "theta": {
     "pathDiff": 10,
-    "rowDiff": -1.188,
-    "wallDiff": 22.204,
-    "urgency": 674.141,
-    "wallsWhenClose": 57.211,
-    "center": -1.013,
-    "adjacent": 3.856,
-    "lockedRace": 35.004,
-    "wallThreat": 0.695,
-    "netWallThreat": 8.082,
-    "wallChain": 3.853,
-    "routeDiversity": -1.654
+    "rowDiff": -1.196,
+    "wallDiff": 22.216,
+    "urgency": 674.151,
+    "wallsWhenClose": 57.186,
+    "center": -1.003,
+    "adjacent": 3.86,
+    "lockedRace": 35.077,
+    "wallThreat": 0.722,
+    "netWallThreat": 8.098,
+    "wallChain": 3.849,
+    "routeDiversity": -1.663
   },
-  "updatedAt": "2026-12-19T21:36:57.866Z"
+  "updatedAt": "2026-12-19T22:20:12.650Z"
 }
